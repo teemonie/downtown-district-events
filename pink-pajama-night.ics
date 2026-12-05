@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Downtown Disney District//Pink Pajama Night//EN
+PRODID:-//District Days//Pink Pajama Night//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VTIMEZONE
@@ -21,14 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pink-pajama-night-20261228@downtowndistrictevents
-DTSTAMP:20261205T232700Z
-DTSTART;TZID=America/Los_Angeles:20261228T180000
-DTEND;TZID=America/Los_Angeles:20261228T220000
+UID:pink-pajama-night-20261229@downtowndistrictevents
+DTSTAMP:20261205T234800Z
+DTSTART;TZID=America/Los_Angeles:20261229T180000
+DTEND;TZID=America/Los_Angeles:20261229T220000
 SUMMARY:Pink Pajama Night
 LOCATION:Downtown Disney District, Anaheim, CA
 DESCRIPTION:Guests are invited to wear their coziest pink pajamas for a special evening at the Downtown Disney District. Enjoy live music, sweet treats, festive photo spots and a pajama parade along the District.
 STATUS:CONFIRMED
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 END:VCALENDAR
