@@ -27,8 +27,8 @@ DTSTART;TZID=America/Los_Angeles:20261229T180000
 DTEND;TZID=America/Los_Angeles:20261229T220000
 SUMMARY:Pink Pajama Night
 LOCATION:Downtown Disney District, Anaheim, CA
-DESCRIPTION:Guests are invited to wear their coziest pink pajamas for a special evening at the Downtown Disney District. Enjoy live music, sweet treats, festive photo spots and a pajama parade along the District.
+DESCRIPTION:Guests are invited to wear their coziest pink pajamas for a special evening at the Downtown Disney District. Enjoy live music, sweet treats, and festive photo spots. DVC Members can pick up a special treat at Lucky Strike.
 STATUS:CONFIRMED
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 END:VCALENDAR
